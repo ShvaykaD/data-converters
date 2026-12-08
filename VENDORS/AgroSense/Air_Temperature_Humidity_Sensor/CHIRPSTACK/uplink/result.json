@@ -4,7 +4,7 @@
   "profile": "Chirpstack default device profile",
   "label": "Device name",
   "telemetry": {
-    "battery": 2.9,
+    "battery": 1002.9,
     "humidity": 39.3,
     "temperature": 24.8
   },
