@@ -133,3 +133,4 @@ This error indicates that the result.json file does not match the actual output 
 To resolve this issue, update your result.json file or modify the converter logic as necessary. After making the required changes, push your updates to the same branch. The validation workflow will automatically re-run and re-check your PR.
 
 Converters are accepted only in TBEL. Files outside `VENDORS/` are not checked by the workflow: it lists them in a warning, and a maintainer reviews them.
+
